@@ -1,5 +1,5 @@
 <div>
-  <a href="https://www.mayankdev.in/" target="_blank"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=https://mayankdev.in/&fontSize=40&fontColor=d0d5d9&fontAlign=50&fontAlignY=70&rotate=0&stroke=-&strokeWidth=0&animation=blink&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  /></a>
+  <a href="https://www.mayankgul.me/" target="_blank"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=https://mayankgul.me/&fontSize=40&fontColor=d0d5d9&fontAlign=50&fontAlignY=70&rotate=0&stroke=-&strokeWidth=0&animation=blink&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  /></a>
 </div>
 
 <h1 aligh="left">👋🏻   Hi, I'm Mayank! <a href="https://www.linkedin.com/in/mayank-gulati-dev/" target="_blank"><img align="right" src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  /></h1></a>
